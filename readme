@@ -1,0 +1,40 @@
+WaiterAgent ->
+A WaiterAgent is responsible for taking orders from customers, serving food and drinks, and 
+ensuring that customers have a pleasant dining experience. They may also be responsible 
+for setting up tables, cleaning up after customers, and handling payments. WaiterAgents 
+need to have good communication skills, be able to multitask, and have a friendly 
+demeanor to provide excellent customer service.   
+
+MenuAgent ->
+A MenuAgent is responsible for creating and managing the restaurant's menu. They may work with chefs to develop new dishes, update prices, and ensure that the menu is appealing to customers. MenuAgents need to have a good understanding of food and beverage trends, as well as the ability to analyze customer preferences and adjust the menu accordingly. They may also be responsible for creating promotional materials and marketing campaigns to attract customers to the restaurant. MenuAgents should have strong organizational skills and be able to work collaboratively 
+with chefs, waitstaff, and management to ensure a cohesive dining experience.
+
+CheckoutAgent ->
+A CheckoutAgent is responsible for processing customer payments and handling transactions at 
+the end of a dining experience. They may work at a cash register or use a mobile payment 
+system to complete transactions. CheckoutAgents need to have good math skills, be able to 
+handle cash and credit card transactions accurately, and provide
+
+ChefOrderAgent ->
+A ChefOrderAgent is responsible for receiving and managing orders from the waitstaff and ensuring 
+that they are prepared correctly and in a timely manner. They may work closely with the kitchen 
+staff to coordinate the preparation of dishes and ensure that they meet the restaurant's quality 
+standards.
+
+DeliverAgent ->
+A DeliverAgent is responsible for delivering food and drinks from the kitchen to the customers' 
+tables. They need to have good communication skills to coordinate with the kitchen staff and 
+waitstaff, as well as the ability to navigate the restaurant efficiently and ensure timely 
+delivery of orders.
+
+ConsumeAgent ->
+A ConsumeAgent is responsible for consuming the food and drinks served at the restaurant. They
+may provide feedback on the quality of the food and service, and their experience can help 
+improve the overall dining experience for other customers.
+
+BillingAgent ->
+A BillingAgent is responsible for generating and managing customer bills, ensuring that all 
+items are accurately accounted for and that customers are charged correctly. They may also 
+handle any billing inquiries or disputes that arise, and work closely with the CheckoutAgent 
+to ensure a smooth payment process. BillingAgents need to have strong attention to detail and 
+good customer service skills to handle billing issues effectively.
